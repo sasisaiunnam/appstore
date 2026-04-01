@@ -1,0 +1,19 @@
+body{
+  background-image:linear-gradient(to bottom,rgb(234, 238, 239),rgb(118, 184, 206));
+  height: 100vh;
+  
+}
+
+ul{
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+.center-container{
+  display: flex;
+  justify-content: center; 
+  align-items: center;     
+  flex-direction: column;
+  margin: 40px 0;         
+  width: 100%;
+}
